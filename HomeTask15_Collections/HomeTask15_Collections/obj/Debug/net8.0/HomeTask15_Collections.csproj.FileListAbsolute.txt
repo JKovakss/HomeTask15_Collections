@@ -1,0 +1,14 @@
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\bin\Debug\net8.0\HomeTask15_Collections.exe
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\bin\Debug\net8.0\HomeTask15_Collections.deps.json
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\bin\Debug\net8.0\HomeTask15_Collections.runtimeconfig.json
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\bin\Debug\net8.0\HomeTask15_Collections.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\bin\Debug\net8.0\HomeTask15_Collections.pdb
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.AssemblyInfoInputs.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.AssemblyInfo.cs
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.csproj.CoreCompileInputs.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\refint\HomeTask15_Collections.dll
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.pdb
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\HomeTask15_Collections.genruntimeconfig.cache
+C:\Users\Abbas\OneDrive\Masaüstü\HomeTasks\HomeTask15\HomeTask15_Collections\HomeTask15_Collections\obj\Debug\net8.0\ref\HomeTask15_Collections.dll

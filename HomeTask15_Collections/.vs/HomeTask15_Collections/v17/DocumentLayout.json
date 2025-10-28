@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abbas\\OneDrive\\Masa\u00FCst\u00FC\\HomeTasks\\HomeTask15\\HomeTask15_Collections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{825E94E2-E03A-42F1-A924-6E1E01C7BE18}|HomeTask15_Collections\\HomeTask15_Collections.csproj|c:\\users\\abbas\\onedrive\\masa\u00FCst\u00FC\\hometasks\\hometask15\\hometask15_collections\\hometask15_collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825E94E2-E03A-42F1-A924-6E1E01C7BE18}|HomeTask15_Collections\\HomeTask15_Collections.csproj|solutionrelative:hometask15_collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Abbas\\OneDrive\\Masa\u00FCst\u00FC\\HomeTasks\\HomeTask15\\HomeTask15_Collections\\HomeTask15_Collections\\Program.cs",
+              "RelativeDocumentMoniker": "HomeTask15_Collections\\Program.cs",
+              "ToolTip": "C:\\Users\\Abbas\\OneDrive\\Masa\u00FCst\u00FC\\HomeTasks\\HomeTask15\\HomeTask15_Collections\\HomeTask15_Collections\\Program.cs",
+              "RelativeToolTip": "HomeTask15_Collections\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwFEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:04:44.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
